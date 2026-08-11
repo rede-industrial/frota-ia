@@ -1,0 +1,8 @@
+{
+    "name": "rede-industrial/frota-ia",
+    "description": "FROTA DE IAs — Sistema unificado de gerenciamento da frota SIGMA",
+    "type": "project",
+    "require": {
+        "php": ">=8.3"
+    }
+}
