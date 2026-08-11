@@ -1,12 +1,13 @@
-services:
+﻿services:
   - type: web
     name: frota-ia
-    env: php
-    buildCommand: ""
-    startCommand: php -S 0.0.0.0:$PORT index.php
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    region: oregon
+    branch: master
+    autoDeployTrigger: commit
     envVars:
       - key: SYNC_TOKEN
         sync: false
       - key: FROTA_OS_DIR
         value: /tmp/frota-os
-    autoDeploy: yes
